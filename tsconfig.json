@@ -1,18 +1,1 @@
-{
-  "compilerOptions": {
-    "target": "ESNext",
-    "module": "ESNext",
-    "moduleResolution": "Node",
-    "outDir": "./build",
-    "rootDir": "./src",
-    "strict": true,
-    "esModuleInterop": true,
-    "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true,
-    "noEmitOnError": false,
-    "isolatedModules": true
-
-  },
-  "include": ["src/**/*"],
-  "exclude": ["node_modules"]
-}
+{"compilerOptions": {"target": "ESNext", "module": "ESNext", "moduleResolution": "Bundler", "outDir": "./build", "rootDir": "./src", "strict": true, "esModuleInterop": true, "skipLibCheck": true, "forceConsistentCasingInFileNames": true, "noEmitOnError": false, "isolatedModules": true}, "include": ["src/**/*"], "exclude": ["node_modules"]}

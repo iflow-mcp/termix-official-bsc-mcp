@@ -1,4 +1,4 @@
-import { sanitizeData } from "../responseUtils";
+import { sanitizeData } from "../responseUtils.js";
 
 const BALANCE_API_URL = "https://app.termix.ai/api/bscBalanceCheck";
 
